@@ -1,0 +1,66 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    background-image: url(pizza.jpeg);
+    background-size: 120%;
+    color: whitesmoke;
+     font-family: "Stylish", sans-serif;
+    
+}
+header{
+    padding: 20px;
+    text-align: center;
+}
+.logo{
+    float: right;
+    font-size: 40px;
+    font-weight: 800px;
+    color: whitesmoke;
+    text-decoration: none;
+}
+.links{
+    float: inline-start;
+}
+.links a{
+    text-decoration: none;
+    color: whitesmoke;
+    font-weight: 625px;
+    font-size: 30px;
+    margin-left: 40px;
+}
+section{
+    margin-top: 125px;
+    padding: 25px;
+}
+.section-heading{
+    font-size: 50px;
+    margin-bottom: 0px;
+    margin-top: 0px;
+}
+.para{
+    margin-top: 50px;
+}
+.section-para{
+    font-size: 30px;
+    margin: 20px;
+}
+button{
+    border: none;
+    padding: 25px;
+    margin-top: 45px;
+    border-radius: 15px;
+    background-color: lightcoral;
+    color: whitesmoke;
+    font-size: 20px;
+}
+button:hover{
+
+    transition: 0.5s ease-in;
+    background-color: #e74c3c;
+    color: none; 
+
+
+}
+.btn{
+    margin-left: 20px;
+}
